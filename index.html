@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urdu Fonts — Live Preview &amp; CDN Pack (14 Nastaliq &amp; Arabic Web Fonts)</title>
+  <meta name="description" content="Preview 14 verified CDN-ready Urdu Nastaliq, Arabic &amp; Persian web fonts live: Mehr, Emad, Nafees, Jameel Noori, Faiz, AlQalam, Photex, NooreHuda, NooreHira, Noto Nastaliq Urdu, Gulzar &amp; Amiri.">
+  <link rel="stylesheet" href="./urdu-fonts.css">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #047857;
+      --accent-soft: #ecfdf5;
+      --accent-ink: #065f46;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0b1220 0%, #0f2922 100%);
+      color: #f8fafc;
+      padding: 40px 20px 36px;
+      border-bottom: 1px solid rgba(148,163,184,0.2);
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #6ee7b7;
+      background: rgba(16,185,129,0.14);
+      border: 1px solid rgba(16,185,129,0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 40px); line-height: 1.15; }
+    .hero p { margin: 0 0 20px; color: #cbd5e1; max-width: 680px; font-size: 15px; }
+    .cdn-box {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      background: rgba(15,23,42,0.75);
+      border: 1px solid rgba(148,163,184,0.28);
+      border-radius: 12px;
+      padding: 12px 14px;
+      max-width: 860px;
+    }
+    .cdn-box code {
+      flex: 1;
+      min-width: 240px;
+      color: #a7f3d0;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 12.5px;
+      word-break: break-all;
+    }
+    .btn {
+      cursor: pointer;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--accent);
+      color: #fff;
+      transition: transform 0.08s ease, opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn:active { transform: translateY(1px); }
+    .btn-ghost {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-ghost.active {
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      border-color: #6ee7b7;
+    }
+    .hero-links { margin-top: 16px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; }
+    .hero-links a { color: #6ee7b7; text-decoration: none; font-weight: 600; }
+    .hero-links a:hover { text-decoration: underline; }
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin: -18px auto 24px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.05);
+    }
+    textarea#sampleInput {
+      width: 100%;
+      min-height: 82px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 22px;
+      line-height: 2;
+      direction: rtl;
+      resize: vertical;
+      font-family: "Mehr", "Noto Nastaliq Urdu", "Amiri", serif;
+      color: var(--ink);
+      background: #fcfdfd;
+    }
+    .ctrl-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 12px;
+    }
+    .presets, .filters, .sliders { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    label.slider { font-size: 12.5px; color: var(--muted); display: flex; align-items: center; gap: 6px; font-weight: 600; }
+    input[type="range"] { accent-color: var(--accent); width: 110px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 16px;
+      padding-bottom: 40px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover { border-color: #94a3b8; box-shadow: 0 6px 18px rgba(15,23,42,0.05); }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .card h2 { margin: 0; font-size: 16px; }
+    .family-tag { font-size: 12px; color: var(--muted); font-family: ui-monospace, Consolas, monospace; margin-top: 2px; }
+    .badges { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .badge-fast { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+    .badge-heavy { background: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+    .badge-google { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+    .preview-box {
+      direction: rtl;
+      unicode-bidi: isolate;
+      min-height: 92px;
+      padding: 14px;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 12px;
+      color: var(--ink);
+      overflow-wrap: break-word;
+    }
+    .lazy-note {
+      font-size: 12.5px;
+      color: var(--muted);
+      direction: ltr;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 0;
+    }
+    .card-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .card-actions a { font-size: 12.5px; color: var(--accent-ink); text-decoration: none; font-weight: 600; margin-left: auto; }
+    .card-actions a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 26px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    footer a { color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.18s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    main { padding: 0 20px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Gaazi / Urdu-Fonts • Live Studio</div>
+      <h1>14 Verified Urdu, Arabic &amp; Persian Web Fonts</h1>
+      <p>Type any Urdu, Arabic, or Persian text below to compare Nastaliq and Naskh web fonts side-by-side. Fast fonts load immediately; heavy desktop fonts load only on click so this page stays quick on mobile.</p>
+      <div class="cdn-box">
+        <code id="cdnLink">&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Gaazi/Urdu-Fonts@main/urdu-fonts.css"&gt;</code>
+        <button class="btn" id="copyCdnBtn" type="button">Copy CDN Link</button>
+      </div>
+      <div class="hero-links">
+        <a href="https://github.com/Gaazi/Urdu-Fonts" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://www.fiverr.com/gaazi_in" target="_blank" rel="noopener">Hire for Custom RTL / Nastaliq Setup (Fiverr @gaazi_in)</a>
+        <a href="https://www.linkedin.com/in/md-ubaidullah-689109458/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Preview controls">
+      <textarea id="sampleInput" lang="ur" dir="rtl" aria-label="Sample RTL text">خوش آمدید! خوبصورت اردو نستعلیق ویب فونٹس کا لائیو نمونہ دیکھیں اور اپنی ویب سائٹ میں ایک لائن سے شامل کریں۔</textarea>
+      <div class="ctrl-row">
+        <div class="presets">
+          <button class="btn btn-ghost active" type="button" data-preset="urdu">اردو</button>
+          <button class="btn btn-ghost" type="button" data-preset="arabic">العربية</button>
+          <button class="btn btn-ghost" type="button" data-preset="persian">فارسی</button>
+          <button class="btn btn-ghost" type="button" data-preset="poetry">شعر</button>
+        </div>
+        <div class="sliders">
+          <label class="slider">Size <span id="sizeVal">28px</span>
+            <input type="range" id="sizeRange" min="18" max="58" value="28">
+          </label>
+          <label class="slider">Line <span id="lhVal">2.2</span>
+            <input type="range" id="lhRange" min="1.4" max="3.2" step="0.1" value="2.2">
+          </label>
+        </div>
+      </div>
+      <div class="ctrl-row">
+        <div class="filters">
+          <button class="btn btn-ghost active" type="button" data-filter="all">All (14)</button>
+          <button class="btn btn-ghost" type="button" data-filter="fast">Fast (&lt; 250 KB)</button>
+          <button class="btn btn-ghost" type="button" data-filter="google">Google Fonts</button>
+          <button class="btn btn-ghost" type="button" data-filter="heavy">Heavy / Classic</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" id="fontGrid" aria-label="Font preview cards"></section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Need custom Urdu / Arabic / Persian RTL web layouts or Nastaliq typography setup?
+      <a href="https://www.fiverr.com/gaazi_in" target="_blank" rel="noopener">Order on Fiverr (@gaazi_in)</a>
+      &bull;
+      <a href="https://github.com/Gaazi/Urdu-Fonts" target="_blank" rel="noopener">Source on GitHub</a>
+      <p style="margin:8px 0 0;font-size:12px;">Original font copyrights belong to their respective creators and foundries. Verify license terms before commercial redistribution.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const PRESETS = {
+      urdu: "خوش آمدید! خوبصورت اردو نستعلیق ویب فونٹس کا لائیو نمونہ دیکھیں اور اپنی ویب سائٹ میں ایک لائن سے شامل کریں۔",
+      arabic: "أهلاً وسهلاً بكم! جرّب الخطوط العربية والأردية الجميلة مباشرةً وانسخ كود CSS بضغطة واحدة.",
+      persian: "خوش آمدید! نمونه زنده فونت‌های زیبا را ببینید و با یک خط در وب‌سایت خود استفاده کنید.",
+      poetry: "ہزاروں خواہشیں ایسی کہ ہر خواہش پہ دم نکلے\nبہت نکلے مرے ارمان لیکن پھر بھی کم نکلے"
+    };
+
+    const FONTS = [
+      { name: "NooreHuda", family: "NooreHuda", size: "54 KB", speed: "fast", lang: "ar", repo: "https://github.com/Gaazi/Urdu-Fonts" },
+      { name: "Mehr Nastaliq Web", family: "Mehr", size: "55 KB", speed: "fast", lang: "ur", repo: "https://github.com/Gaazi/Urdu-Fonts" },
+      { name: "NooreHira", family: "NooreHira", size: "72 KB", speed: "fast", lang: "ar", repo: "https://github.com/Gaazi/Urdu-Fonts" },
+      { name: "Emad Nastaliq", family: "Emad-Nastaliq", size: "83 KB", speed: "fast", lang: "ur", repo: "https://github.com/Gaazi/Emad-Nastaliq" },
+      { name: "Nafees Nastaliq v1.2", family: "Nafees", size: "144 KB", speed: "fast", lang: "ur", repo: "https://github.com/Gaazi/Nafees-Nastaliq" },
+      { name: "Photex Nice Nastaliq", family: "Photex-Nice-Nastaliq", size: "183 KB", speed: "fast", lang: "ur", repo: "https://github.com/Gaazi/photex-nice-nastaliq" },
+      { name: "Photex Decorative Nastaliq", family: "Photex-Decorative-Nastaliq", size: "212 KB", speed: "fast", lang: "ur", repo: "https://github.com/Gaazi/Photex-Decorative-Nastaliq" },
+      { name: "Noto Nastaliq Urdu", family: "Noto Nastaliq Urdu", size: "Google CDN", speed: "google", lang: "ur", repo: "https://fonts.google.com/specimen/Noto+Nastaliq+Urdu" },
+      { name: "Gulzar", family: "Gulzar", size: "Google CDN", speed: "google", lang: "ur", repo: "https://fonts.google.com/specimen/Gulzar" },
+      { name: "Amiri", family: "Amiri", size: "Google CDN", speed: "google", lang: "ar", repo: "https://fonts.google.com/specimen/Amiri" },
+      { name: "AlQalam Taj Nastaliq", family: "AlQalam-Taj-Nastaleeq", size: "3.6 MB", speed: "heavy", lazy: true, lang: "ur", repo: "https://github.com/Gaazi/AlQalam-Taj-Nastaliq" },
+      { name: "Faiz Lahori Nastaliq v2", family: "Faiz-Nastaliq", size: "4.4 MB", speed: "heavy", lazy: true, lang: "ur", repo: "https://github.com/Gaazi/Faiz-Nastaliq" },
+      { name: "Jameel Noori Kasheeda v3", family: "JameelNooriNastaliqKasheedah", size: "5.9 MB", speed: "heavy", lazy: true, lang: "ur", repo: "https://github.com/Gaazi/Jameel-Noori-Nastaliq-Kaseeda" },
+      { name: "Jameel Noori Nastaliq v4", family: "JameelNooriNastaliq", size: "9.4 MB", speed: "heavy", lazy: true, lang: "ur", repo: "https://github.com/Gaazi/Jameel-Noori" }
+    ];
+
+    const loadedHeavy = new Set();
+    let activeFilter = "all";
+
+    const sampleInput = document.getElementById("sampleInput");
+    const sizeRange = document.getElementById("sizeRange");
+    const lhRange = document.getElementById("lhRange");
+    const sizeVal = document.getElementById("sizeVal");
+    const lhVal = document.getElementById("lhVal");
+    const grid = document.getElementById("fontGrid");
+    const toast = document.getElementById("toast");
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => toast.classList.remove("show"), 1800);
+    }
+
+    async function copyText(text, label) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(label || "Copied!");
+      } catch {
+        showToast("Select & copy manually");
+      }
+    }
+
+    function badgeClass(speed) {
+      if (speed === "fast") return "badge-fast";
+      if (speed === "google") return "badge-google";
+      return "badge-heavy";
+    }
+
+    function render() {
+      const txt = sampleInput.value || PRESETS.urdu;
+      const sz = sizeRange.value + "px";
+      const lh = lhRange.value;
+      sizeVal.textContent = sz;
+      lhVal.textContent = lh;
+
+      const list = FONTS.filter(f => activeFilter === "all" || f.speed === activeFilter);
+      grid.innerHTML = "";
+
+      for (const f of list) {
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const top = document.createElement("div");
+        top.className = "card-top";
+        top.innerHTML = `<div><h2>${f.name}</h2><div class="family-tag">"${f.family}"</div></div><div class="badges"><span class="badge ${badgeClass(f.speed)}">${f.size}</span></div>`;
+
+        const preview = document.createElement("div");
+        preview.className = "preview-box";
+        if (f.lazy && !loadedHeavy.has(f.family)) {
+          preview.innerHTML = `<div class="lazy-note"><span>Heavy font (${f.size}) — loads only on demand to keep page fast.</span><button class="btn btn-ghost" type="button">Load &amp; Preview</button></div>`;
+          preview.querySelector("button").addEventListener("click", () => {
+            loadedHeavy.add(f.family);
+            render();
+          });
+        } else {
+          preview.lang = f.lang;
+          preview.style.fontFamily = `"${f.family}", serif`;
+          preview.style.fontSize = sz;
+          preview.style.lineHeight = lh;
+          preview.style.whiteSpace = "pre-line";
+          preview.textContent = txt;
+        }
+
+        const actions = document.createElement("div");
+        actions.className = "card-actions";
+        const copyCss = document.createElement("button");
+        copyCss.className = "btn";
+        copyCss.type = "button";
+        copyCss.textContent = "Copy CSS";
+        copyCss.addEventListener("click", () => {
+          copyText(`font-family: "${f.family}", "Mehr", "Noto Nastaliq Urdu", serif;\ndirection: rtl;\nline-height: ${lh};`, `Copied ${f.name} CSS`);
+        });
+        const repoLink = document.createElement("a");
+        repoLink.href = f.repo;
+        repoLink.target = "_blank";
+        repoLink.rel = "noopener";
+        repoLink.textContent = "Repo ↗";
+
+        actions.append(copyCss, repoLink);
+        card.append(top, preview, actions);
+        grid.append(card);
+      }
+    }
+
+    document.getElementById("copyCdnBtn").addEventListener("click", () => {
+      copyText(document.getElementById("cdnLink").textContent, "CDN <link> copied!");
+    });
+    sampleInput.addEventListener("input", render);
+    sizeRange.addEventListener("input", render);
+    lhRange.addEventListener("input", render);
+
+    document.querySelectorAll("[data-preset]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-preset]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        sampleInput.value = PRESETS[btn.dataset.preset];
+        render();
+      });
+    });
+
+    document.querySelectorAll("[data-filter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-filter]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    render();
+  </script>
+</body>
+</html>
