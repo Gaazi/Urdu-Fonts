@@ -1,111 +1,163 @@
-/* Mehr Nastaliq Web Font v2 */
+/* =====================================================================
+   Gaazi/Urdu-Fonts — Verified CDN-Ready Urdu Nastaliq & Arabic Web Fonts
+   https://github.com/Gaazi/Urdu-Fonts
+   ===================================================================== */
+
+/* Mehr Nastaliq Web Font (55 KB) */
 @font-face {
-  font-family: 'Mehr';
-  src: url(https://cdn.jsdelivr.net/npm/urdu-fonts/fonts/mehr.woff2) format('woff2'),
-       url(https://unpkg.com/urdu-fonts/fonts/mehr.woff2) format('woff2'),
-       url(//unpkg.com/urdu-fonts/fonts/mehr.woff2) format('woff2'),
-       url(//unpkg.com/mehr/mehr.woff) format('woff'),
-       url(//unpkg.com/mehr/mehr.ttf) format('truetype');
+  font-family: "Mehr";
+  src: url('https://cdn.jsdelivr.net/npm/urdu-fonts/fonts/mehr.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Urdu-Fonts@main/fonts/mehr.woff2') format('woff2');
   unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-/* Jameel Noori Nastaliq v4 */
+/* NooreHira (72 KB) */
 @font-face {
-  font-family: "J.N.Nastaliq";
-  src: url(https://cdn.jsdelivr.net/npm/jameel-noori/fonts/jameel-noori-nastaleeq4.woff2) format('woff2'),
-      url(https://unpkg.com/jameel-noori/fonts/jameel-noori-nastaleeq4.woff2) format('woff2');
+  font-family: "NooreHira";
+  src: url('https://cdn.jsdelivr.net/gh/Gaazi/Urdu-Fonts@main/fonts/noorehira.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
+
+/* NooreHuda (54 KB) */
+@font-face {
+  font-family: "NooreHuda";
+  src: url('https://cdn.jsdelivr.net/gh/Gaazi/Urdu-Fonts@main/fonts/noorehuda.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Jameel Noori Nastaliq v4 (9.4 MB) */
 @font-face {
   font-family: "JameelNooriNastaliq";
-  src: url(https://cdn.jsdelivr.net/npm/jameel-noori/fonts/jameel-noori-nastaleeq4.woff2) format('woff2'),
-      url(https://unpkg.com/jameel-noori/fonts/jameel-noori-nastaleeq4.woff2) format('woff2');
+  src: url('https://cdn.jsdelivr.net/npm/jameel-noori/fonts/jameel-noori-nastaleeq4.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Jameel-Noori@main/fonts/jameel-noori-nastaleeq4.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "J.N.Nastaliq";
+  src: url('https://cdn.jsdelivr.net/npm/jameel-noori/fonts/jameel-noori-nastaleeq4.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Jameel-Noori@main/fonts/jameel-noori-nastaleeq4.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-/* Jameel Noori Nastaliq Kasheedah v3 */
-@font-face {
-  font-family: "J.N.N.Kashida";
-    src: url(https://cdn.jsdelivr.net/npm/jameel-noori-nastaliq-kasheeda/fonts/JameelNooriNastaliqKasheed3.woff2) format('woff2'),
-         url(https://unpkg.com/jameel-noori-nastaliq-kasheeda/fonts/JameelNooriNastaliqKasheeda3.woff2) format('woff2');
-}
-/* Jameel Noori Nastaliq Kasheedah v3 */
+/* Jameel Noori Nastaliq Kasheeda v3 (5.9 MB) — fixed typo & wrong URL */
 @font-face {
   font-family: "JameelNooriNastaliqKasheedah";
-    src: url(https://cdn.jsdelivr.net/npm/jameel-noori/fonts/jameel-noori-nastaleeq4.woff2) format('woff2'),
-         url(https://unpkg.com/jameel-noori/fonts/jameel-noori-nastaleeq4.woff2) format('woff2');
-  }
+  src: url('https://cdn.jsdelivr.net/npm/jameel-noori-nastaliq-kasheeda/fonts/JameelNooriNastaliqKasheeda3.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Jameel-Noori-Nastaliq-Kaseeda@main/fonts/JameelNooriNastaliqKasheeda3.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "J.N.N.Kashida";
+  src: url('https://cdn.jsdelivr.net/npm/jameel-noori-nastaliq-kasheeda/fonts/JameelNooriNastaliqKasheeda3.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Jameel-Noori-Nastaliq-Kaseeda@main/fonts/JameelNooriNastaliqKasheeda3.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
-  /* Nafees Nastaliq */
-  @font-face {
-    font-family: 'Nafees';
-    src: url(https://cdn.jsdelivr.net/npm/nafees-nastaliq/fonts/nafees-nastaliq-v1.2.woff2) format('woff2'),
-         url(https://unpkg.com/nafees-nastaliq/fonts/nafees-nastaliq-v1.2.woff2) format('woff2'),
-         url('https://fontlibrary.org/assets/fonts/nafees-nastaleeq/f7aa4eb888367518b563474b4f498f40/4e99406984f565d64d32a29bd46a456e/NafeesRegular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-  }
-  
-/* Emad Nastaliq */
-@font-face{font-family:Emad-Nastaliq;src:url(https://cdn.jsdelivr.net/npm/emad-nastaliq/fonts/Emad-Nastaliq.woff2) format('woff2'),url(https://unpkg.com/emad-nastaliq/fonts/Emad-Nastaliq.woff2) format('woff2')}
+/* Nafees Nastaliq v1.2 (144 KB) */
+@font-face {
+  font-family: "Nafees";
+  src: url('https://cdn.jsdelivr.net/npm/nafees-nastaliq/fonts/nafees-nastaliq-v1.2.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Nafees-Nastaliq@main/fonts/nafees-nastaliq-v1.2.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
-/* Faiz Lahori Nastaliq v2 */
+/* Emad Nastaliq (83 KB) */
+@font-face {
+  font-family: "Emad-Nastaliq";
+  src: url('https://cdn.jsdelivr.net/npm/emad-nastaliq/fonts/Emad-Nastaliq.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Emad-Nastaliq@main/fonts/Emad-Nastaliq.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Faiz Lahori Nastaliq v2 (4.4 MB) */
 @font-face {
   font-family: "Faiz-Nastaliq";
-  src: url(https://cdn.jsdelivr.net/npm/faiz-nastaliq/fonts/FaizNastaliq2.woff2) format('woff2'),
-       url(https://unpkg.com/faiz-nastaliq/fonts/FaizNastaliq2.woff2) format('woff2');
+  src: url('https://cdn.jsdelivr.net/npm/faiz-nastaliq/fonts/FaizNastaliq2.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Faiz-Nastaliq@main/fonts/FaizNastaliq2.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-/* AlQalam_Taj_Nastaleeq */
+/* AlQalam Taj Nastaliq (3.6 MB) */
 @font-face {
   font-family: "AlQalam-Taj-Nastaleeq";
-  src: url(https://cdn.jsdelivr.net/npm/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2) format('woff2'),
-       url(https://unpkg.com/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2) format('woff2');
+  src: url('https://cdn.jsdelivr.net/npm/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/AlQalam-Taj-Nastaliq@main/fonts/alqalam-taj-nastaliq.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-/* Photex-Decorative-Nastaliq */
-@font-face{font-family:Photex-Decorative-Nastaliq;src: url(https://cdn.jsdelivr.net/npm/photex-decorative-nastaliq@1.0.0/fonts/photex-decorative-nastaliq.woff2) format('woff2'),url(https://unpkg.com/photex-decorative-nastaliq@1.0.0/fonts/photex-decorative-nastaliq.woff2) format('woff2');}
-
-/* Photex-Nice-Nastaliq */
-@font-face{font-family:Photex-Nice-Nastaliq;src:url(https://cdn.jsdelivr.net/npm/photex-nice-nastaliq/fonts/photex-nice-nastaliq.woff2) format('woff2'),url(https://unpkg.com/photex-nice-nastaliq/fonts/photex-nice-nastaliq.woff2) format('woff2')}
-
-/* 'UrduKhushKhatiBook' */
+/* Photex Decorative Nastaliq (212 KB) — fixed case-sensitive fallback */
 @font-face {
-  font-family: "Urdu-Khush-Khati";
-  src: url('https://fontlibrary.org/assets/fonts/urdukhushkhati-ttf/3212540d7bf97a3f151974a29e6bc324/22abbaa1e151632d39d4c5cc0d29e95b/UrduKhushKhatiBook.ttf') format('truetype');
+  font-family: "Photex-Decorative-Nastaliq";
+  src: url('https://cdn.jsdelivr.net/npm/photex-decorative-nastaliq/fonts/photex-decorative-nastaliq.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Photex-Decorative-Nastaliq@main/fonts/Photex-Decorative-Nastaliq.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Photex Nice Nastaliq (183 KB) */
+@font-face {
+  font-family: "Photex-Nice-Nastaliq";
+  src: url('https://cdn.jsdelivr.net/npm/photex-nice-nastaliq/fonts/photex-nice-nastaliq.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/photex-nice-nastaliq@main/fonts/photex-nice-nastaliq.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Google Fonts: Noto Nastaliq Urdu, Gulzar, Amiri */
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  src: url('https://fonts.gstatic.com/s/notonastaliqurdu/v20/LhWNMUPbN-oZdNFcBy1-DJYsEoTq5pudQ9L940pGPkB3Qt_-PK-V2t_8.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-  font-family: 'Jameel-Khushkhat-LK';
-  src: url('https://fontlibrary.org/assets/fonts/jameel-khushkhat-lk/219a5cf0c0e0acf496cc2d391c2ff4b1/c81c5a3e69df6a98290661ad70edabbb/JameelKhushkhatLKRegular.ttf') format('truetype');
+  font-family: "Gulzar";
+  src: url('https://fonts.gstatic.com/s/gulzar/v12/Wnz6HAc9eB3HB2I7YzYYmg8.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-  font-family: 'Noto Nastaliq Urdu';
-  line-height: 2.5em;
-  src: url(https://fonts.gstatic.com/s/notonastaliqurdu/v20/LhWNMUPbN-oZdNFcBy1-DJYsEoTq5pudQ9L940pGPkB3Qt_-PK-V2t_8.woff2) format('woff2');
+  font-family: "Amiri";
+  src: url('https://fonts.gstatic.com/s/amiri/v27/J7aRnpd8CGxBHpUrtLMA7w.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-@font-face {
-font-family: 'Gulzar';
-src: url(https://fonts.gstatic.com/s/gulzar/v12/Wnz6HAc9eB3HB2I7YzYYmg8.woff2) format('woff2');
+/* Recommended RTL helper class */
+.urdu-text,
+.rtl-text {
+  font-family: "Mehr", "Emad-Nastaliq", "Nafees", "Noto Nastaliq Urdu", "Amiri", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.25;
 }
-
-@font-face {
-font-family: 'Amiri';
-src: url(https://fonts.gstatic.com/s/amiri/v27/J7aRnpd8CGxBHpUrtLMA7w.woff2) format('woff2');
-}
-
-/* CSS Aplly */
-/* Fonts Name List: if you want to use any fonts Enter Provided Fonts Name After font-family:  */
-/* font-family: "Mehr", "Emad-Nastaliq", "Nafees", "J.N.Nastaliq", "J.N.N.Kashida", "Faiz-Nastaliq", "AlQalam-Taj-Nastaleeq", "Photex-Decorative-Nastaliq", "Photex-Nice-Nastaliq", "Urdu Khush Khati", "Jameel Khushkhat-LK", "Gulzar", "Noto Nastaliq Urdu", "Amiri", "JameelNooriNastaliq", "JameelNooriNastaliqKasheedah"; */
-body {
-    font-family: "Mehr", "Emad-Nastaliq", "Nafees", "Gulzar";  /* use provided fonts */
-    line-height: 2.25em;
-}
-.post-title {
-  font-family: "Mehr", "Emad-Nastaliq", "Nafees", "Gulzar";
-}
-
-.post-body {
-      font-family: "Mehr", "Emad-Nastaliq", "Nafees", "Gulzar";
-}
-
