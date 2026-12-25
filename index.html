@@ -128,9 +128,12 @@
     input[type="range"] { accent-color: var(--accent); width: 110px; }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(460px, 1fr));
+      gap: 18px;
       padding-bottom: 40px;
+    }
+    @media (max-width: 520px) {
+      .grid { grid-template-columns: 1fr; }
     }
     .card {
       background: var(--surface);
@@ -241,8 +244,8 @@
           <button class="btn btn-ghost" type="button" data-preset="poetry">شعر</button>
         </div>
         <div class="sliders">
-          <label class="slider">Size <span id="sizeVal">28px</span>
-            <input type="range" id="sizeRange" min="18" max="58" value="28">
+          <label class="slider">Size <span id="sizeVal">24px</span>
+            <input type="range" id="sizeRange" min="18" max="58" value="24">
           </label>
           <label class="slider">Line <span id="lhVal">2.2</span>
             <input type="range" id="lhRange" min="1.4" max="3.2" step="0.1" value="2.2">
