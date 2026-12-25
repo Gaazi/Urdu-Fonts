@@ -2,6 +2,9 @@
 
 ![npm](https://img.shields.io/badge/npm-urdu--fonts-cb3837) ![Fonts](https://img.shields.io/badge/fonts-14%20families-10b981) ![Format](https://img.shields.io/badge/format-WOFF2-blue) ![RTL](https://img.shields.io/badge/script-Urdu%20%7C%20Arabic%20%7C%20Persian-10b981)
 
+> **Live Interactive Preview:** Test all 14 Urdu, Arabic & Persian fonts live at **[https://gaazi.github.io/Urdu-Fonts/](https://gaazi.github.io/Urdu-Fonts/)**
+
+
 A collection of **14 verified, CDN-ready Urdu Nastaliq & Arabic web font families** (`WOFF2` + `font-display: swap`) for websites, blogs, portals, and web apps. Every CDN URL in `urdu-fonts.css` has been tested for HTTP `200`.
 
 ## Quick Start (One Line — Recommended)
